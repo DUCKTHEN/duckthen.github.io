@@ -108,3 +108,5 @@ body:has(dialog[open]) { overflow:hidden }
 .watch span { position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:clamp(50px,7vw,78px);aspect-ratio:1;border-radius:50%;background:#141419a6;color:white;font:22px Arial;letter-spacing:-4px;backdrop-filter:blur(8px) }
 .watch:hover span { background:#121216da }
 .youtube { font-size:14px;white-space:nowrap }
+/* DHGS */
+@media (min-width:933px) { nav { gap:0; justify-content:space-between } }
